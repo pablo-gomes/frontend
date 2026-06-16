@@ -36,7 +36,10 @@
         html,
         body {
             height: 100%;
-            background: var(--paper);
+            background: url(bg.png);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
             color: var(--ink);
             font-family: var(--font-body);
             overflow: hidden;
@@ -512,7 +515,7 @@
 
         .mentor {
             position: absolute;
-            height: 72%;
+            height: 509px;
             left: 0;
             bottom: 0;
             filter: grayscale(0.5)
@@ -524,7 +527,9 @@
                 max-width: 88%;
                 font-size: 0.84rem;
             }
-
+            .mentor {
+                display: none;
+            }
             .welcome-glyph {
                 font-size: 3rem;
             }
